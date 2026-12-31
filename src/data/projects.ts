@@ -840,6 +840,101 @@ export const projects: TPortfolioProject[] = [
       ],
     },
   },
+  {
+    id: "voice-of-god",
+    slug: "voice-of-god",
+    title: "Voice of God Accessories",
+    subtitle:
+      "Retail and wholesale store for shoemaking materials, tools, and fashion accessories",
+    category: "E-commerce",
+    categories: ["E-commerce", "Full Stack", "Business Platforms"],
+    industry: "Materials and accessories retail",
+    clientType: "HOLASVISION product build",
+    summary:
+      "Voice of God Accessories is a live storefront for leather, soles, threads, buckles, tools, and related supplies. Shoppers browse by category, compare products, use retail or wholesale pricing, and check out with delivery across Nigeria.",
+    problem:
+      "Workshops and fashion businesses need one place to buy materials at retail or bulk rates — without phone-tag orders and unclear stock or pricing rules.",
+    goals: [
+      "Present categories and featured products for makers and brands",
+      "Support retail and wholesale price modes with minimum quantities",
+      "Run accounts, cart, checkout, and admin operations on a live domain",
+    ],
+    solution:
+      "A Vite and React storefront backed by Supabase for catalog, auth, profiles, and admin RPCs, with Paystack at checkout. The production site runs at voiceofgod.store.",
+    architecture:
+      "React 19 and TypeScript on Vite with React Router, Tailwind CSS, and Framer Motion. Supabase powers auth, product data, customer profiles, orders, and admin tools. Cart, wishlist, and compare state live in client providers. Checkout integrates Paystack. SEO uses a generated sitemap and prerendered routes.",
+    responsibilities: [
+      "Storefront, category navigation, product detail, and search",
+      "Retail and wholesale pricing, cart, wishlist, and product compare",
+      "Customer accounts, dashboards, and admin product and order management",
+      "Supabase data layer and production deployment on the voiceofgod.store domain",
+    ],
+    features: [
+      "Shop by category with filters and product variants",
+      "Retail and wholesale pricing with minimum order quantities",
+      "Cart drawer, checkout, delivery details, and Paystack payment",
+      "Wishlist, favorites, and side-by-side product compare",
+      "Customer dashboards for retail and wholesale accounts",
+      "Admin surfaces for products, categories, orders, customers, and messages",
+    ],
+    technologyStack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Framer Motion",
+      "React Router",
+      "Supabase",
+      "Paystack",
+    ],
+    engineeringChallenges: [
+      "Modeling retail and wholesale price modes and minimum quantities per product",
+      "Keeping catalog, cart, auth, and admin flows consistent on one Supabase-backed app",
+    ],
+    results: [],
+    businessImpact: [
+      "Gives makers and businesses a live store with browse, bulk pricing, and checkout",
+      "Shows end-to-end e-commerce delivery from catalog through admin operations",
+    ],
+    gallery: [
+      {
+        src: "/images/projects/voiceofgod-home.jpg",
+        alt: "Voice of God Accessories homepage — Quality Accessories Built for Better Craft, with shop and wholesale entry points",
+      },
+      {
+        src: "/images/projects/voiceofgod-brand.png",
+        alt: "Voice of God Accessories branding and VG monogram",
+      },
+    ],
+    liveDemo: {
+      url: "https://voiceofgod.store",
+      label: "Live store",
+    },
+    repository: {
+      url: "https://github.com/Damgreat/VoiceofGod",
+      visibility: "private",
+      label: "Private repository",
+    },
+    projectStatus: "in-production",
+    year: 2026,
+    featured: false,
+    isRepresentative: false,
+    outcomesAreEstimates: false,
+    testimonial: null,
+    seo: {
+      title: "Voice of God Accessories Case Study — Retail & Wholesale Store",
+      description:
+        "Voice of God Accessories is a HOLASVISION e-commerce store for shoemaking and fashion materials, with Supabase, retail and wholesale pricing, and Paystack checkout at voiceofgod.store.",
+      keywords: [
+        "Voice of God Accessories",
+        "e-commerce",
+        "wholesale",
+        "Supabase",
+        "Nigeria",
+        "HOLASVISION",
+      ],
+    },
+  },
 ];
 
 export function getAllPortfolioProjects(): TPortfolioProject[] {
